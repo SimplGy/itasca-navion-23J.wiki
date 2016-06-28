@@ -1,3 +1,4 @@
+```
 . 2 135 watt Kyocera solar panels, paralleled, mounted with 3M VHB
 . Bogart Engineering Trimetric TM2025 battery monitor
 . Morningstar Tristar 45 solar controller
@@ -24,6 +25,7 @@ outlet by over-cab bed
 . Stained pine center compartment cover (between driver/passenger seats)
 . USB outlet strip over dinette table for device charging
 . Verizon 6620L 2.4/5 Ghz wifi hotspot
+```
 
 ---
 
